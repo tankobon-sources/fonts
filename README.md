@@ -10,6 +10,7 @@ Fonts that the Mancat reader uses to letter translated speech bubbles. The app d
 | comicneue-tr-bold.ttf | Comic Neue Bold, Turkish letters added | SIL OFL 1.1 |
 | notosans.ttf | Noto Sans Regular, Latin subset | SIL OFL 1.1 |
 | oranienbaum.ttf | Oranienbaum | SIL OFL 1.1 |
+| patrickhand.ttf | Patrick Hand Regular | SIL OFL 1.1 |
 | sriracha.ttf | Sriracha | SIL OFL 1.1 |
 | lettering-tr.ttf, lettering-tr-italic.ttf | Mancat Lettering | see below |
 
